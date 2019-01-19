@@ -26,10 +26,3 @@ Betelgeuse is a fast, portable Omni Layer implementation that is based off the B
 - [Decentralized Meta Exchange](MetaDEx)
 - [Exchanging BTG for tokens](DEx)
 
-
-## Frequently Asked Questions: (under development)
-
-- [Why do I need bitcoin gold to create Betelgeuse transactions?](Why-do-I-need-bitcoin -gold-to-create-Betelgeuse-transactions%3F)
-
-
-
