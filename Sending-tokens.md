@@ -4,8 +4,7 @@ When we want to send some tokens to other person, we need 3 things:
 2) Have tokens in balance
 3) Have some BTG
 
-In this example we are going to send 1 token 
-form address "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9" to "mmyWM7ayXngP2xGKd7ei6U4RaVwSQwC9GY"
+In this example we are going to send 1 token  from address "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9" (our address) to   "mmyWM7ayXngP2xGKd7ei6U4RaVwSQwC9GY" (receiver's address).
 
 
 
