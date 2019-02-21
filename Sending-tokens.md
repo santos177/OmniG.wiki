@@ -13,7 +13,7 @@ In this example we are going to send 1 token  from address "n3nv6zzjoxebAdeXBuWB
 To see if we are synchronized, just use the command:
 
 ```
-bgold-cli omni_getinfo
+./bgold-cli omni_getinfo
 ```
 the output is going to be:
 
@@ -37,7 +37,7 @@ In this case we are using the BTG testnet. You can see here the "block" informat
 
 If our address is "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9" and we need to send tokens of the id = 3, we need to see if there's balance available using the command:
 ```
- ./bgold-cli omni_getbalance "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9" 3
+./bgold-cli omni_getbalance "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9" 3
 
 ```
 the output for this example is:
@@ -93,6 +93,7 @@ the output is:
 The transaction in the BTG testnet explorer:
 https://test-explorer.bitcoingold.org/insight/tx/8da0c9fbd9ca2c46c171bae7e2fcd0f1f1e616e80336f9a2f9b1c06c4e68dc29
 
+
 ### 5) Checking token balance in receiver's address.
 
 Using omni_getbalance again with the receiver's address and the propertyId equal to 3.
@@ -108,6 +109,7 @@ the output:
   "reserved": "0"
 
 ```
+
 
 ### 6) Checking token balance in our address.
 
