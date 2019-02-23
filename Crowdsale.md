@@ -3,6 +3,7 @@ Crowdsales is a very common way to finance Startups or small business. Selling t
 On this example Alice is going to create a crowdsale for his Startup called CryptoPower, then some inverstor (Bob) is going to purchase just 1 cryptopower token using fantasy coins (on this example those coins have propertyId equal to 3). Finally alice close the crowdsale manually.
 Important: We need BTG in the Alice address, and Bob adress to make the transactions, as always.
 
+
 ### 1) Checking balance on fantasy token:
 
 Every crowdsale, exchange his tokens for others on top of the protocol. On this case CryptoPower exchange cryptopower tokens for fantasy tokens. Fantasy tokens are the number 3 on the list of properties, we can check this  using the command:
@@ -61,7 +62,7 @@ the output is:
 Bob have 1000 fantasy tokens.
 
 
-### 3) Creating Crowdsale
+### 2) Creating Crowdsale
 
 The Alice's address is mkDnwgHMnsgj14Zmm8eyywvZPprF5FtWvR, now we have to use the next command to create the crowdsale:
 
@@ -121,7 +122,7 @@ the output is:
 Alice's crowdsale is ready to receive investors and his property id is 4.
 
 
-### 4) Investing in the Crowdsale
+### 3) Investing in the Crowdsale
 
 Bob can now invest on the crowdsale, just sending fantasy tokens to the Alice's Address:
 On this case, is going to send just 1 token.
@@ -155,7 +156,7 @@ the output is:
 }
 ```
 
-### 5) Closing the Crowdsale manually
+### 4) Closing the Crowdsale manually
 
 Alice can close the crowdsale at anytime, just using the command:
 
