@@ -1,4 +1,4 @@
-Crowdsales is a very common way to finance Startups or small business. Selling tokens as part of the company or maybe as a promise of futures benefits, can be used to grow up a lot of interest projects or ideas around the world.
+Crowdsale is a very common way to finance Startups or small business. Selling tokens as part of the company or maybe as a promise of futures benefits, can be used to grow up a lot of interest projects or ideas around the world.
 
 On this example Alice is going to create a crowdsale for his Startup called CryptoPower, then some inverstor (Bob) is going to purchase just 1 cryptopower token using fantasy coins (on this example those coins have propertyId equal to 3). Finally alice close the crowdsale manually.
 Important: We need BTG in the Alice address, and Bob adress to make the transactions, as always.
