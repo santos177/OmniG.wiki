@@ -69,7 +69,7 @@ The Alice's address is mkDnwgHMnsgj14Zmm8eyywvZPprF5FtWvR, now we have to use th
 ```
 bgold-cli omni_sendissuancecrowdsale "mkDnwgHMnsgj14Zmm8eyywvZPprF5FtWvR" 1 2 0 "crowdsale" "crowdsale" "CryptoPower" "www.cryptopower.com"  "solar power driven by crypto" 3 1 9999999999 0 50
 ```
-The first argument is Alice's address. The second one is the ecosystem (1: main ecosystem). The third is divisible or indivisible tokens option (2: divisible). The others args are name, category, subcategory, web site, data, property desired (this is 3 because Alice want to exchange cryptopower tokens for fantasy tokens), tokens per unit (on this case is 1:1), the deadline of the crowdsale as Unix timestamp , early bird bonus for participants in percent per week (on this case is 0 to simplyfing) , a percentage of tokens that will be granted to the issuer (for Alice 50% of each emmited token).
+The first argument is Alice's address. The second one is the ecosystem (1: main ecosystem). The third is divisible or indivisible tokens option (2: divisible), next, number zero means we don't have previous crowdsales. The others args are name, category, subcategory, web site, data, property desired (this is 3 because Alice want to exchange cryptopower tokens for fantasy tokens), tokens per unit (on this case is 1:1), the deadline of the crowdsale as Unix timestamp , early bird bonus for participants in percent per week (on this case is 0 to simplyfing) , a percentage of tokens that will be granted to the issuer (for Alice 50% of each emmited token).
 
 After the confirmation of the block, we can watch the existance of the crowdsale using the command:
 
