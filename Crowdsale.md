@@ -192,6 +192,6 @@ the output is:
 }
 
 ```
-data "closedearly" is true, which means Alice closed the crowdsale after the deadline.
+data "closedearly" is true, which means Alice closed the crowdsale before the deadline.
 
 See more information here: https://github.com/OmniLayer/spec#new-property-creation-via-crowdsale-with-variable-number-of-tokens
