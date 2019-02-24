@@ -4,8 +4,8 @@ We call MetaDEx to the exchange that is used to sell/buy tokens on top of the be
 On this example Alice is going to sell fantasy tokens (property id = 3) in order to get dUSD tokens (property id = 4).
 Important: We need BTG in the Alice address, and Bob adress to make the transactions, as always. This example was made on regtest.
 
-Alice's address: mff8mzUwdD6xeH1RP4WcFcjiCkHhY952Y5
-Bob's address: mkTPDEzoiFHQ54196HGcEYyovV9nxHPJvd.
+Alice's address:mff8mzUwdD6xeH1RP4WcFcjiCkHhY952Y5
+Bob's address:mkTPDEzoiFHQ54196HGcEYyovV9nxHPJvd.
 
 
 
