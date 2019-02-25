@@ -1,4 +1,4 @@
-The Betelgeuse is a communications protocol, based in OmniLayer, that uses block chain to enable features such as smart contracts, user currencies and decentralized peer-to-peer exchanges, all on top of Bitcoin Gold.
+The Betelgeuse is a communications protocol, based in OmniLayer, that uses block chain to enable features such as smart properties, user currencies and decentralized peer-to-peer exchanges, all on top of Bitcoin Gold.
 
 This project is an independent effort (not from Omni Foundation), and grew up in the beggining just as a funny and experimental code. Today it counts with the Bitcoin Gold community support and a few developers who enjoy expanding the good ideas disscused years ago starting with J.R. Willett (we are talking about Mastercoin Project).
 
