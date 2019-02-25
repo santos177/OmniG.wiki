@@ -1,6 +1,6 @@
 Betelgeuse's DEx (be careful: this is not the MetaDEx) is used for people who wants to exchange tokens for BTGs. The seller just publish his offer, and then other participants can subscribe to it.
 
-On this example Alice is going to sell 1000 fantasy tokens (property id=3) for 10 BTGs.Bob is going to accept this offer and pay to Alice the BTGs.
+On this example Alice is going to sell 1000 fantasy tokens (property id=3) for 10 BTGs. Bob is going to accept this offer and pay to Alice the BTGs.
 Important: We need BTG in the Alice address, and Bob adress to make the transactions, as always. This example was made on regtest.
 
 Alice's address:mff8mzUwdD6xeH1RP4WcFcjiCkHhY952Y5
