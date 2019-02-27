@@ -147,7 +147,7 @@ We can see here the subscription of Bob to the Alice's offer. The final step is 
 
 ### 4) Paying tokens
 
-Now Bob MUST pay 10 BTGs to Alice's address but adding a "dust" output to the Exodus Address * ,only to signal that it's a special transaction (a payment of tokens). This can be done using for example, "sendmany" comand, or maybe a raw transaction.
+Now Bob MUST pay 2 BTGs to Alice's address but adding a "dust" output to the Exodus Address * ,only to signal that it's a special transaction (a payment of tokens). This can be done using for example, "sendmany" comand, or maybe a raw transaction.
 
 4.1) Using send many:
 
