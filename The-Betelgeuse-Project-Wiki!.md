@@ -22,7 +22,7 @@ Betelgeuse is a fast, portable Omni Layer implementation that is based off the B
 
 - [Using Betelgeuse to create tokens](Creating-custom-tokens)
 - [Sending tokens](Sending-tokens)
-- [Creating Crowdsale](Crowsales)
+- [Creating Crowdsale](Crowsale)
 - [Decentralized Meta Exchange](MetaDEx)
 - [Exchanging BTG for tokens](DEx)
 
