@@ -89,7 +89,7 @@ the output is:
     "propertyid": 3,
     "seller": "mff8mzUwdD6xeH1RP4WcFcjiCkHhY952Y5",
     "amountavailable": "1000.00000000",
-    "bitcoindesired": "10.00000000",
+    "bitcoindesired": "2.00000000",
     "unitprice": "0.002000000",
     "timelimit": 30,
     "minimumfee": "0.00002980",
@@ -135,7 +135,7 @@ the output is:
         "block": 107,
         "blocksleft": 30,
         "amount": "1000.00000000",
-        "amounttopay": "10.00000000"
+        "amounttopay": "2.00000000"
       }
     ]
   }
