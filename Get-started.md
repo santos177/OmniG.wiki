@@ -3,8 +3,9 @@
 You will need appropriate libraries to run Betelgeuse on Unix, please see [doc/build-unix.md](../tree/master/doc/build-unix.md).
 You will need to install git & pkg-config:
 
-sudo apt-get install git
+sudo apt-get install git 
 sudo apt-get install pkg-config
+
 Clone the Betelgeuse repository:
 
 git clone https://github.com/santos177/OmniG/.git
