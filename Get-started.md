@@ -4,6 +4,7 @@ You will need appropriate libraries to run Betelgeuse on Unix, please see [doc/b
 You will need to install git & pkg-config:
 
 sudo apt-get install git 
+
 sudo apt-get install pkg-config
 
 Clone the Betelgeuse repository:
