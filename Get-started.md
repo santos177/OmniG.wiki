@@ -20,12 +20,12 @@ make
 ### 2) Configuration
 
 Betelgeuse utilizes the same configuration setup as Bitcoin Gold Core:
-
 The default configuration directory defaults to ~/.bitcoingold/ directory.
 The default configuration file defaults to bitcoingold.conf
 It's important to utilize the txindex=1 and server=1 options and also the datacarriersize=220 for the OP_RETURN data that we need to send.
 
 A sample config shown below:
+
 
 ```
 rpcthreads=64 #adjust based on your system resources/need
@@ -39,7 +39,7 @@ testnet=1  #if you want to play in testnet
 ```
 
 
-### 3)Initial Launch
+### 3) Initial Launch
 
 Start Betelgeuse using ./bgoldd. The inital parse step for a first time run will take up to one hour or more, during this time your client will scan the blockchain for Betelgeuse transactions. You can view the output of the parsing at any time by viewing the log located in your datadir, by default: ~/.bitcoingold/omnicore.log.
 
@@ -48,7 +48,7 @@ If a message is returned asking you to reindex, pass the -reindex flag as startu
 After this step completes, check that the installation went smoothly by issuing the following command ./bgold-cli omni_getinfo which should return the Betelgeuse as well as some additional information related to the client.
 
 
-### 3) Current feature set:
+### 4) Current feature set:
 
 -Broadcasting of simple send (tx 0) , and send to owners (tx 3)
 
