@@ -22,7 +22,7 @@ make
 
 Betelgeuse utilizes the same configuration setup as Bitcoin Gold Core:
 The default configuration directory defaults to ~/.bitcoingold/ directory.
-The default configuration file defaults to bitcoingold.conf
+The default configuration file defaults to bitcoingold.conf .
 It's important to utilize the txindex=1 and server=1 options and also the datacarriersize=220 for the OP_RETURN data that we need to send.
 
 A sample config shown below:
