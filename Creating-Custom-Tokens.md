@@ -4,7 +4,7 @@ On this example we are going to create tickets for Daft Punk Concert and send it
 
 ### 1) List unspent outputs
 
-Firt of all, we need BTGs in the manager's address.
+Firt of all, we need BTGs in the issuer's address.
 
 List unspent outputs for n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9 .
 
@@ -128,9 +128,9 @@ the output is:
 ]
 ```
 
-### 5) Checking token balance in manager's address.
+### 5) Checking token balance in issuer's address.
 
-After check the creation of the new property, we can see in the manager's address 100000 tickets:
+After check the creation of the new property, we can see in the issuer's address 100000 tickets:
 
 ```
 ./bgold-cli omni_getbalance "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9" 3
@@ -146,9 +146,9 @@ the output is:
 ```
 
 
-### 5) Send the tokens from manager to customer
+### 5) Send the tokens from issuer to customer
 
-Using the omni_send command we send from the manager to customer just 1 ticket.
+Using the omni_send command we send from the issuer to customer just 1 ticket.
 
 ```
 ./btg-cli omni_send "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9" "mmX6Rkdv1q274deRo1KCHiLztScHom4LKA" 1
@@ -177,7 +177,7 @@ the output:
 
 ```
 
-### 6) Checking token balance in manager's address.
+### 6) Checking token balance in issuer's address.
 
 It contains 99999 tokens now:
 
