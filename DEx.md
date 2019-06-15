@@ -299,5 +299,6 @@ the output is:
   "reserved": "0"
 }
 ```
-
 *See more information here: https://github.com/OmniLayer/spec#purchase-mastercoins-with-bitcoins
+
+ Watch the Tutorial: https://youtu.be/kL4WwuIe9VU
