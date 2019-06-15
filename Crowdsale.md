@@ -196,4 +196,4 @@ data "closedearly" is true, which means Alice closed the crowdsale before the de
 
 See more information here: https://github.com/OmniLayer/spec#new-property-creation-via-crowdsale-with-variable-number-of-tokens
 
-Watch the Tutorial: https://
+Watch the Tutorial: https://youtu.be/WD7KgR5yZAA
