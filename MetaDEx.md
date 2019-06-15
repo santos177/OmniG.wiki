@@ -198,3 +198,5 @@ the output is:
 The exchange is completed now. Of course, every participant can offer in different ways. Somebody can just offer a half of his tokens or maybe somebody can offer an amount of tokens at different unit price.
 
 See more information here: https://github.com/OmniLayer/spec#sell-omni-protocol-coins-for-another-omni-protocol-currency
+
+Watch the Tutorial: https://youtu.be/byWgraAgZx0
