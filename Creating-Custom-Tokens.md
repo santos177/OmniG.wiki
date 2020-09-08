@@ -1,6 +1,6 @@
-One of the principal features that Betelgeuse brings to Bitcoin Gold blockchain are the tokens. Tokens can represent economic instruments like stocks, options, bonds or maybe concert tickets,  almost every asset that you can imagine in the real or virtual world (do you know cryptokitties?). Tokens can be emitted by a issuer, the only responsable for the amounts created. Also can be sended, even traded. In this example we only going to create a new token.
+One of the principal features that Betelgeuse brings to Bitcoin Gold blockchain are the tokens. Tokens can represent economic instruments like stocks, options, bonds or maybe concert tickets,  almost every asset that you can imagine in the real or virtual world (do you know cryptokitties?). Tokens can be emitted by an issuer, the only responsible for the amounts created. Also can be sended, even traded. In this example we only going to create a new token.
 
-On this example we are going to create tickets for Daft Punk Concert and send it to a costumer, the show manager's  is going to create 100000 tickets using the address: "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9", and then sent 1 of those to the customer's  address: "mmX6Rkdv1q274deRo1KCHiLztScHom4LKA" , with a transaction fee of 0.0006 BTG.
+On this example we are going to create tickets for Daft Punk Concert and send it to a custumer, the show manager's  is going to create 100000 tickets using the address: "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9", and then sent 1 of those to the customer's  address: "mmX6Rkdv1q274deRo1KCHiLztScHom4LKA" , with a transaction fee of 0.0006 BTG.
 
 ### 1) List unspent outputs
 
